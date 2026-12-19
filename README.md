@@ -2,6 +2,12 @@
 
 Autonomous disaster-zone search & rescue drone simulation (Cyberwave SDK + Python).
 
+## At a glance
+
+Seeded missions run locally and reproducibly, combining planning, perception, localization, navigation, flight control, communications, supervision, and evaluation. The drone's pose can optionally be mirrored to a Cyberwave twin for visualization.
+
+![Example mission map, seed 7](khoj_output/mission_map_seed7.png)
+
 ## Setup (Windows PowerShell)
 
 ```powershell
